@@ -1,3 +1,4 @@
+import utils.session
 import json
 from kanren import Relation, facts, run, conde, var, eq
 

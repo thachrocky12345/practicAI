@@ -1,3 +1,5 @@
 reated by .ignore support plugin (hsz.mobi)
 .idea
 *.pyc
+config.bat
+node_modules
